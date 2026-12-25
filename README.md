@@ -171,6 +171,3 @@ I'm continuously developing my skills in SQL, Python, Azure, PySpark, and modern
 My goal is to build strong technical expertise in designing, developing, and optimizing scalable data pipelines and data warehouse solutions.
 
 ---
-
-
-[![Built with Data With Baraa](https://img.shields.io/badge/Built_with-Data_With_Baraa-F5B301?style=for-the-badge)](https://github.com/DataWithBaraa/sql-data-warehouse-project)
