@@ -1,15 +1,23 @@
 # Project Requirements
 
-A one-page PDF version of this document is in [Project_Requirements.pdf](Project_Requirements.pdf).
-
-## Building the Data Warehouse (Data Engineering)
+## Building a Modern Data Warehouse Using SQL Server
 
 ### Objective
-Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
+Design and develop a modern data warehouse using SQL Server to integrate sales data from multiple source systems, enabling efficient analytical reporting and data-driven business decision-making.
 
-### Specifications
-- **Data Sources**: Import data from two source systems (ERP and CRM) provided as CSV files.
-- **Data Quality**: Cleanse and resolve data quality issues prior to analysis.
-- **Integration**: Combine both sources into a single, user-friendly data model designed for analytical queries.
-- **Scope**: Focus on the latest dataset only; historization of data is not required.
-- **Documentation**: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
+### Project Specifications
+
+- **Data Sources:** Extract and load data from two source systems (ERP and CRM), provided in CSV format.
+
+- **Data Quality:** Identify, validate, and resolve data quality issues, including missing values, duplicates, inconsistent formats, and incorrect records.
+
+- **Data Integration:** Integrate data from both source systems into a unified and structured data model to support analytical queries and reporting.
+
+- **Data Scope:** Focus on the latest available dataset. Historical data tracking and historization are outside the scope of this project.
+
+- **Data Modeling:** Implement a Star Schema consisting of Fact and Dimension tables to support efficient analytical queries.
+
+- **Documentation:** Provide clear documentation of the data warehouse architecture, data flow, data model, and business rules to support developers, business stakeholders, and analytics teams.
+
+### Expected Outcome
+A structured and reliable SQL Server data warehouse that consolidates ERP and CRM sales data, maintains data quality, and provides a business-ready foundation for analytical reporting.
